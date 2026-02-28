@@ -23,5 +23,5 @@ This project performs basic arithmetic operations and was created as a practice 
 ---
 
 ## 🚀 Getting Started
-<img width="1918" height="873" alt="image" src="https://github.com/user-attachments/assets/e3da9b9f-1a72-4016-8452-81b871b88708" />
+that's include the image 
 
